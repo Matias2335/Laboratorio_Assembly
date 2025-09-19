@@ -1,0 +1,19 @@
+MOV 20H, #10H
+
+MOV 30H, #0FFH
+
+MOV R2, 20H
+
+MOV A, R2
+
+MOV 40H , #20H
+
+INC R2
+
+DEC A
+
+ADD A, R2
+
+MOV A , R1
+
+MOV A, #0

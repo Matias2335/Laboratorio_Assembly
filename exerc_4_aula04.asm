@@ -1,0 +1,5 @@
+MOV R0, #127
+
+LOOP:
+MOV @R0, #03
+DJNZ R0, LOOP
